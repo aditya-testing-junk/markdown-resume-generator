@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Resume Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Markdown Resume Generator</h1>
+    
+    <form id="resumeForm">
+      <label>Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>LinkedIn:</label>
+      <input type="url" id="linkedin">
+
+      <label>GitHub:</label>
+      <input type="url" id="github">
+
+      <label>Skills (comma separated):</label>
+      <input type="text" id="skills">
+
+      <label>Projects (one per line):</label>
+      <textarea id="projects"></textarea>
+
+      <label>Experience (one per line):</label>
+      <textarea id="experience"></textarea>
+
+      <label>Education (one per line):</label>
+      <textarea id="education"></textarea>
+
+      <button type="button" onclick="generateMarkdown()">Generate Markdown</button>
+    </form>
+
+    <h2>Your Markdown Resume</h2>
+    <textarea id="output" readonly></textarea>
+    <button onclick="copyMarkdown()">Copy to Clipboard</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
